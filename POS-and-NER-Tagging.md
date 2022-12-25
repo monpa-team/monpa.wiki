@@ -21,6 +21,7 @@
 |ETCCATEGORY|刪節號|
 |EXCLAMATIONCATEGORY|驚嘆號|
 |FW|外文標記|
+|LOC|地名|
 |Na|普通名詞|
 |Nb|專有名稱|
 |Nc|地方詞|
